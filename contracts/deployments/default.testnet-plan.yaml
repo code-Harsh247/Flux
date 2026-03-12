@@ -1,0 +1,46 @@
+---
+id: 0
+name: Testnet deployment
+network: testnet
+stacks-node: "https://api.testnet.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoind.testnet.stacks.co:18332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: mock-sbtc
+            expected-sender: ST13SHH1G14EQ3588J1XYK3BQPPBQGT2CPDDE852S
+            cost: 12550
+            path: mock-sbtc.clar
+            anchor-block-only: true
+            clarity-version: 3
+        - contract-publish:
+            contract-name: flux-vendor
+            expected-sender: ST13SHH1G14EQ3588J1XYK3BQPPBQGT2CPDDE852S
+            cost: 66510
+            path: flux-vendor.clar
+            anchor-block-only: true
+            clarity-version: 3
+        - contract-publish:
+            contract-name: mock-usdcx
+            expected-sender: ST13SHH1G14EQ3588J1XYK3BQPPBQGT2CPDDE852S
+            cost: 12810
+            path: mock-usdcx.clar
+            anchor-block-only: true
+            clarity-version: 3
+        - contract-publish:
+            contract-name: flux-registry
+            expected-sender: ST13SHH1G14EQ3588J1XYK3BQPPBQGT2CPDDE852S
+            cost: 97330
+            path: flux-registry.clar
+            anchor-block-only: true
+            clarity-version: 3
+        - contract-publish:
+            contract-name: flux-escrow
+            expected-sender: ST13SHH1G14EQ3588J1XYK3BQPPBQGT2CPDDE852S
+            cost: 59380
+            path: flux-escrow.clar
+            anchor-block-only: true
+            clarity-version: 3
+      epoch: "3.2"

@@ -12,6 +12,8 @@ build/
 # Clarinet / Stacks
 contracts/.cache/
 contracts/node_modules/
+contracts/settings/Testnet.toml
+contracts/settings/Mainnet.toml
 
 # Environment variables
 .env

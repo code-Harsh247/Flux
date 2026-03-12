@@ -10,10 +10,10 @@
 (define-constant contract-owner tx-sender)
 
 ;; sBTC staking thresholds (in satoshis, 1 sBTC = 100,000,000 sats)
-(define-constant min-stake u100000)       ;; 0.001 sBTC minimum stake
-(define-constant unbonding-period u1008)  ;; ~7 days at ~10 min/block
-(define-constant slash-rate u10)          ;; Slash 10% of stake per threshold hit
-(define-constant slash-threshold u5)      ;; Disputes before slash is triggered
+(define-constant min-stake u100000)        ;; 0.001 sBTC minimum stake
+(define-constant unbonding-period u120960) ;; ~7 days at ~5 sec/block (Nakamoto)
+(define-constant slash-rate u10)           ;; Slash 10% of stake per threshold hit
+(define-constant slash-threshold u5)       ;; Disputes before slash is triggered
 
 ;; ---- Error Codes ----
 
