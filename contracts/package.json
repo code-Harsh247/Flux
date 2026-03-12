@@ -1,0 +1,19 @@
+{
+  "name": "flux-tests",
+  "version": "1.0.0",
+  "description": "Clarinet unit tests for Flux smart contracts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:report": "vitest run -- --coverage --costs"
+  },
+  "dependencies": {
+    "@hirosystems/clarinet-sdk": "^3.6.0",
+    "@stacks/transactions": "^7.2.0",
+    "@types/node": "^24.4.0",
+    "vitest": "^3.2.4",
+    "vitest-environment-clarinet": "^2.3.0"
+  }
+}

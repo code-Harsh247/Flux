@@ -1,0 +1,27 @@
+[project]
+name = "flux"
+description = "Flux - Stripe for AI Agents on Stacks (Bitcoin L2)"
+authors = []
+telemetry = false
+cache_dir = "./.cache"
+
+# Deployment order matters — dependencies listed first
+[contracts.mock-usdcx]
+path = "mock-usdcx.clar"
+epoch = "latest"
+
+[contracts.mock-sbtc]
+path = "mock-sbtc.clar"
+epoch = "latest"
+
+[contracts.flux-vendor]
+path = "flux-vendor.clar"
+epoch = "latest"
+
+[contracts.flux-registry]
+path = "flux-registry.clar"
+epoch = "latest"
+
+[contracts.flux-escrow]
+path = "flux-escrow.clar"
+epoch = "latest"
